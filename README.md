@@ -108,7 +108,7 @@ Music is the core of what I do. Software and design are the tools I use to build
 <table>
 <tr>
 <td valign="middle" width="88">
-<img src="https://raw.githubusercontent.com/zishan049/Music-Vibe-New-Site/main/public/Assets/musicvibe.png" width="72" height="72" alt="Music Vibe profile picture">
+<img src="https://raw.githubusercontent.com/zishan049/zishan049/main/assets/1000020780-removebg-preview%20(1).png" width="72" height="72" alt="Music Vibe profile picture">
 </td>
 <td valign="middle">
 
