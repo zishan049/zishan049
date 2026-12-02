@@ -68,6 +68,21 @@ Synchronized interaction and shared digital experiences.
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/zishan049/Spot"><img src="https://raw.githubusercontent.com/zishan049/Spot/main/src-tauri/icons/app-icon.svg" width="40" height="40" alt="Spot icon"></a>&nbsp;&nbsp;<strong><a href="https://github.com/zishan049/Spot">Spot</a></strong>
+
+Offline-first desktop music library and player for local audio collections.
+
+<sub>Tauri 2 · React 19 · TypeScript · Rust</sub>
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 ---
